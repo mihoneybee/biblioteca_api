@@ -13,7 +13,11 @@ pip install -r requirements.txt
 python app.py
 ```
 
-A API estará disponível em `https://github.com/mihoneybee/biblioteca_api`.
+Para executar no seu computador, a API estará disponível em `http://127.0.0.1:5000`.
+
+O endereço `https://github.com/mihoneybee/biblioteca_api` é o repositório do código no GitHub. Ele não executa o servidor Flask: abrir o repositório no navegador não inicia a API nem disponibiliza os endpoints.
+
+Para tornar os endpoints públicos, a API precisa ser publicada em um serviço compatível com Python, como Render ou Railway. Depois do deploy, use a URL HTTPS fornecida pelo serviço como base das requisições no Thunder Client.
 
 ## Autenticação
 
