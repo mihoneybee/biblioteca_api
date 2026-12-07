@@ -53,3 +53,8 @@ POST /livros
 - `POST /cadastro`
 - `POST /login`
 - `GET /perfil`
+
+
+
+## Galeria
+<img width="787" height="651" alt="image" src="https://github.com/user-attachments/assets/8edc3df4-a1be-4f25-b50a-0f4261e470a1" />
