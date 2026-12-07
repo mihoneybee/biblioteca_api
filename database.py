@@ -1,0 +1,42 @@
+# Desenvolvido por: Mel Isis Costa Silva
+import sqlite3
+from pathlib import Path
+
+DATABASE = Path(__file__).parent / "biblioteca.db"
+
+
+def get_connection():
+    connection = sqlite3.connect(DATABASE)
+    connection.row_factory = sqlite3.Row
+    connection.execute("PRAGMA foreign_keys = ON")
+    return connection
+
+
+def init_db():
+    with get_connection() as connection:
+        connection.executescript(
+            """
+            CREATE TABLE IF NOT EXISTS autores (
+                id INTEGER PRIMARY KEY AUTOINCREMENT,
+                nome TEXT NOT NULL,
+                nacionalidade TEXT
+            );
+
+            CREATE TABLE IF NOT EXISTS livros (
+                id INTEGER PRIMARY KEY AUTOINCREMENT,
+                titulo TEXT NOT NULL,
+                ano INTEGER,
+                autor_id INTEGER NOT NULL,
+                FOREIGN KEY (autor_id) REFERENCES autores (id)
+                    ON DELETE RESTRICT
+            );
+
+            CREATE TABLE IF NOT EXISTS usuarios (
+                id INTEGER PRIMARY KEY AUTOINCREMENT,
+                nome TEXT NOT NULL,
+                email TEXT NOT NULL UNIQUE,
+                senha TEXT NOT NULL,
+                perfil TEXT NOT NULL DEFAULT 'usuario'
+            );
+            """
+        )
