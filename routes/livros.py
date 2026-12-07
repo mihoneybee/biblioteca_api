@@ -46,6 +46,14 @@ def criar_livro(usuario):
         autor = connection.execute("SELECT id FROM autores WHERE id = ?", (autor_id,)).fetchone()
         if autor is None:
             return jsonify({"sucesso": False, "erro": "Autor não encontrado"}), 404
+
+        duplicado = connection.execute(
+            "SELECT id FROM livros WHERE titulo = ? AND autor_id = ?",
+            (titulo, autor_id),
+        ).fetchone()
+        if duplicado:
+            return jsonify({"sucesso": False, "erro": "Este livro já está cadastrado para este autor"}), 409
+
         cursor = connection.execute(
             "INSERT INTO livros (titulo, ano, autor_id) VALUES (?, ?, ?)",
             (titulo, dados.get("ano"), autor_id),
