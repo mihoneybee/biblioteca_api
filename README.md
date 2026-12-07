@@ -70,14 +70,16 @@ POST /livros
 <img width="782" height="743" alt="image" src="https://github.com/user-attachments/assets/8c79c12a-cfb7-4164-b10c-9e0b38ddef93" />
 
 - `5. Excluir um autor.`
-
-- `6. Cadastrar um livro relacionado a um autor.`
+<img width="790" height="670" alt="image" src="https://github.com/user-attachments/assets/c10f11fb-d692-4f2a-a814-7893676cf383" />
 
 - `7. Consultar livros com informações dos autores.`
+<img width="790" height="762" alt="image" src="https://github.com/user-attachments/assets/121204e5-772d-4edd-abe3-5d7350959d66" />
 
 - `8. Atualizar um livro.`
+<img width="790" height="740" alt="image" src="https://github.com/user-attachments/assets/0f73d8eb-138d-4c90-88fc-101a1e7bc24a" />
 
 - `9. Excluir um livro.`
+<img width="778" height="657" alt="image" src="https://github.com/user-attachments/assets/2a979cb3-b44b-4a51-87eb-5200d151bb2f" />
 
 - `10. Cadastrar um usuário.`
 <img width="787" height="651" alt="image" src="https://github.com/user-attachments/assets/8edc3df4-a1be-4f25-b50a-0f4261e470a1" />
@@ -100,3 +102,4 @@ POST /livros
 <img width="773" height="767" alt="image" src="https://github.com/user-attachments/assets/84b60989-147c-466b-8716-73080789c30e" />
 
 - `16. Tentar consultar um registro inexistente.`
+<img width="813" height="630" alt="image" src="https://github.com/user-attachments/assets/6e80dfdb-b640-43c1-a527-4bedcc54d0f4" />
