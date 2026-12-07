@@ -56,5 +56,47 @@ POST /livros
 
 
 
-## Galeria
+## Galeria de Testes
+- `1. Cadastrar um autor.`
+<img width="780" height="630" alt="image" src="https://github.com/user-attachments/assets/e6a94b2b-4611-4839-8e80-e019bfdb59ed" />
+
+- `2. Consultar todos os autores.`
+<img width="785" height="757" alt="image" src="https://github.com/user-attachments/assets/bf288a05-0a59-4c18-aa6c-6659c33dae83" />
+
+- `3. Consultar um autor pelo identificador.`
+<img width="781" height="657" alt="image" src="https://github.com/user-attachments/assets/68c89994-62e9-4def-b6be-92509e88635b" />
+
+- `4. Atualizar um autor.`
+<img width="782" height="743" alt="image" src="https://github.com/user-attachments/assets/8c79c12a-cfb7-4164-b10c-9e0b38ddef93" />
+
+- `5. Excluir um autor.`
+
+- `6. Cadastrar um livro relacionado a um autor.`
+
+- `7. Consultar livros com informações dos autores.`
+
+- `8. Atualizar um livro.`
+
+- `9. Excluir um livro.`
+
+- `10. Cadastrar um usuário.`
 <img width="787" height="651" alt="image" src="https://github.com/user-attachments/assets/8edc3df4-a1be-4f25-b50a-0f4261e470a1" />
+
+- `11. Realizar login e obter o JWT.`
+<img width="791" height="756" alt="image" src="https://github.com/user-attachments/assets/74a9d678-dc2b-486a-9f71-fefc637aebd6" />
+<img width="786" height="756" alt="image" src="https://github.com/user-attachments/assets/1bc22bfe-1219-45c2-b732-6f1ca6d1230b" />
+
+- `12. Acessar /perfil com token válido.`
+<img width="792" height="770" alt="image" src="https://github.com/user-attachments/assets/2d92f11e-69a5-4cfe-80af-be6e2378a60b" />
+
+- `13. Tentar acessar /perfil sem token.`
+<img width="783" height="672" alt="image" src="https://github.com/user-attachments/assets/e726189c-7e32-47e8-9720-7be50d1036c7" />
+
+- `14. Tentar cadastrar um livro como usuário comum.`
+<img width="795" height="750" alt="image" src="https://github.com/user-attachments/assets/3e532f4b-acb7-42c4-85b1-cdfc53ce579f" />
+<img width="788" height="632" alt="image" src="https://github.com/user-attachments/assets/74a0a1e6-9bf4-4671-8777-22cf62569b02" />
+
+- `15. Cadastrar um livro como administrador.`
+<img width="773" height="767" alt="image" src="https://github.com/user-attachments/assets/84b60989-147c-466b-8716-73080789c30e" />
+
+- `16. Tentar consultar um registro inexistente.`
